@@ -1,0 +1,72 @@
+{
+  "fortnite": {
+    "title": "Fortnite Override | Chapter 7 Season 4",
+    "imagePath": "/assets/theme-fortnite.jpg",
+    "sourcePage": "https://www.fortnite.com/news/fortnite-override-break-the-rules-change-the-game",
+    "sourceUrl": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cmt14h2ardvpq07o76t76zt0m",
+    "assetVersion": "872c58eada92",
+    "provider": "official source",
+    "automatic": true,
+    "resolvedAt": "2026-08-21T02:32:53.691476Z"
+  },
+  "lego-fortnite": {
+    "title": "LEGO Fortnite Odyssey",
+    "imagePath": "/assets/theme-lego-fortnite.jpg",
+    "sourcePage": "https://www.fortnite.com/categories/lego",
+    "sourceUrl": "https://cdn2.unrealengine.com/background-lego-web-v4-1920x1080-4cbab78bbfe7-1920x1080-a4072bae9a9f.jpg",
+    "assetVersion": "1c9bb69d2c2d",
+    "provider": "official source",
+    "automatic": true,
+    "resolvedAt": "2026-08-21T02:35:23.183470Z"
+  },
+  "fortnite-festival": {
+    "title": "Fortnite Festival Season 15 | Lil Tecca",
+    "imagePath": "/assets/theme-fortnite-festival.jpg",
+    "sourcePage": "https://www.fortnite.com/news/lil-tecca-takes-the-stage-as-fortnite-festivals-season-15-icon",
+    "sourceUrl": "https://cms-assets.unrealengine.com/cm6l5gfpm05kr07my04cqgy2x/cmrxvvs8a0du107n7acf1pbaw",
+    "assetVersion": "0c1a2275a0bb",
+    "provider": "official source",
+    "automatic": true,
+    "resolvedAt": "2026-08-21T02:32:59.369072Z"
+  },
+  "rocket-racing": {
+    "title": "Rocket Racing | Official Key Art",
+    "imagePath": "/assets/theme-rocket-racing.jpg",
+    "sourcePage": "https://www.fortnite.com/news/rocket-racing-v28-20-swerves-in-with-advanced-tracks",
+    "sourceUrl": "https://cdn2.unrealengine.com/rocket-racing-v28-20-key-art-1920x1080-0e81337a2733.jpg",
+    "assetVersion": "3fc7e8b23fbc",
+    "provider": "official source",
+    "automatic": true,
+    "resolvedAt": "2026-08-21T02:35:23.789113Z"
+  },
+  "rocket-league": {
+    "title": "Rocket League Season 23 | FIFA World Cup 2026",
+    "imagePath": "/assets/theme-rocket-league.webp",
+    "sourcePage": "https://www.rocketleague.com/news/hit-the-pitch-for-the-world-cup-in-rocket-league-season-23",
+    "sourceUrl": "https://cms-assets.unrealengine.com/cmkr1i7c9047e07n0es5291ez/resize=fit:clip,height:720,width:1280/quality=value:100/output=format:webp/cmpzufhcg2hx707mq4wuwdhux",
+    "assetVersion": "5788dec9ec5f",
+    "provider": "official source",
+    "automatic": true,
+    "resolvedAt": "2026-08-20T23:58:00Z"
+  },
+  "rocket-league-sideswipe": {
+    "title": "Rocket League Sideswipe Season 24",
+    "imagePath": "/assets/theme-rocket-league-sideswipe.webp",
+    "sourcePage": "https://sideswipe.rocketleague.com/news/squash-and-tinker-in-rocket-league-sideswipe-season-24",
+    "sourceUrl": "https://us-west-2-epicgames.graphassets.com/cmkr1i7c9047e07n0es5291ez/resize=fit:clip,height:1080,width:1920/output=format:webp/cmfwaczzq6twp07locs5v2wbz",
+    "assetVersion": "522cba969b9f",
+    "provider": "official source",
+    "automatic": true,
+    "resolvedAt": "2026-08-21T02:35:24.560788Z"
+  },
+  "fall-guys": {
+    "title": "Fall Guys | Crown Jam",
+    "imagePath": "/assets/theme-fall-guys.jpg",
+    "sourcePage": "https://www.fallguys.com/news/the-beans-slam-dunk-in-fortnite-for-a-limited-time-crown-jam",
+    "sourceUrl": "https://cdn2.unrealengine.com/fall-guys-crown-jam-arena-1920x1080-40ac9632baea.jpg?resize=1&w=1920",
+    "assetVersion": "9c7878168fb2",
+    "provider": "official source",
+    "automatic": true,
+    "resolvedAt": "2026-08-21T02:35:25.803481Z"
+  }
+}
